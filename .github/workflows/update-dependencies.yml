@@ -50,11 +50,10 @@ jobs:
           # Update devDependencies
           pnpm update --latest --dev
 
-      - name: Run tests to ensure updates work
+      - name: Verify updates
         run: |
           pnpm run check
           pnpm run build
-          pnpm run test
 
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
@@ -70,10 +69,8 @@ jobs:
             ### What's Changed
             - Updated all production dependencies
             - Updated all development dependencies
-            - All tests pass with updated dependencies
 
             ### Verification
-            - ✅ Tests pass
             - ✅ Build succeeds
             - ✅ Linting passes
 

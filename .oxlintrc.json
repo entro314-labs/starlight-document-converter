@@ -34,12 +34,10 @@
     "no-debugger": "off",
     "eqeqeq": "warn",
     "typescript/no-explicit-any": "off",
-    "jest/no-focused-tests": "warn",
-    "jest/no-disabled-tests": "off",
     "require-await": "off",
     "typescript/no-floating-promises": "off"
   },
-  "plugins": ["oxc", "typescript", "unicorn", "import", "react", "jest"],
+  "plugins": ["oxc", "typescript", "unicorn", "import", "react"],
   "globals": {
     "console": "readonly",
     "process": "readonly",
@@ -76,23 +74,6 @@
         "no-unused-vars": "off",
         "import/no-nodejs-modules": "off",
         "no-param-reassign": "off"
-      }
-    },
-    {
-      "files": [
-        "**/*.test.{js,ts}",
-        "**/*.spec.{js,ts}",
-        "**/__tests__/**",
-        "**/test/**",
-        "**/tests/**"
-      ],
-      "rules": {
-        "no-console": "off",
-        "jest/no-focused-tests": "warn",
-        "jest/no-disabled-tests": "off",
-        "typescript/no-explicit-any": "off",
-        "require-await": "off",
-        "no-unused-vars": "off"
       }
     },
     {

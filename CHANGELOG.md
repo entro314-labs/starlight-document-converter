@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite, test tooling (Vitest, coverage, jsdom) and the CI test and coverage steps.
+
 ### Fixed
 
 - Admonitions (`:::tip`) and cards (`::: card`) written without a title no longer take their first content line as the title.

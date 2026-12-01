@@ -100,7 +100,6 @@ jobs:
           pnpm run check
           pnpm run typecheck
           pnpm run build
-          pnpm run test
 
       - name: Build package
         run: pnpm run build

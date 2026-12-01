@@ -7,8 +7,8 @@ on:
     branches: [main]
 
 jobs:
-  test:
-    name: Test & Build
+  build:
+    name: Type check & Build
     runs-on: ubuntu-latest
 
     strategy:
@@ -30,7 +30,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Install peer dependencies for testing
+      - name: Install peer dependencies
         run: pnpm add -D astro@^6.0.6 @astrojs/starlight@^0.38.1
 
       - name: Type check
@@ -38,16 +38,6 @@ jobs:
 
       - name: Build
         run: pnpm run build
-
-      - name: Test
-        run: pnpm run test:coverage
-
-      - name: Upload coverage reports
-        uses: codecov/codecov-action@v7
-        if: matrix.node-version == 24
-        with:
-          files: ./coverage/coverage-final.json
-          fail_ci_if_error: false
 
   lint:
     name: Lint

@@ -2,16 +2,12 @@
 src/
 tsconfig.json
 tsup.config.ts
-vitest.config.ts
 
 # Development files
 .eslintrc.json
 .prettierrc.json
 examples/
 docs/
-tests/
-*.test.ts
-*.spec.ts
 
 # Build tools
 .github/
@@ -23,10 +19,6 @@ tests/
 *.log
 tmp/
 temp/
-
-# Test coverage
-coverage/
-.nyc_output
 
 # Environment files
 .env

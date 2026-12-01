@@ -1,6 +1,6 @@
 # GitHub Actions Workflows
 
-This repository uses several GitHub Actions workflows to automate development, testing, and release processes.
+This repository uses several GitHub Actions workflows to automate development and release processes.
 
 ## 🔄 Available Workflows
 
@@ -15,12 +15,9 @@ This repository uses several GitHub Actions workflows to automate development, t
 
 **What it does:**
 
-- ✅ Tests across Node.js versions (18, 20, 22)
 - ✅ Type checking with TypeScript
 - ✅ Builds the project
-- ✅ Runs test suite with coverage
 - ✅ Lints and formats code with Biome
-- ✅ Uploads coverage reports to Codecov
 
 ### 2. **Update Dependencies**
 
@@ -34,7 +31,7 @@ This repository uses several GitHub Actions workflows to automate development, t
 **What it does:**
 
 - 🔄 Updates all dependencies to latest versions
-- ✅ Runs tests to ensure compatibility
+- ✅ Runs lint and build to ensure compatibility
 - 🔄 Creates a PR with dependency updates
 - 📦 Auto-labels PR for easy review
 
@@ -49,7 +46,7 @@ This repository uses several GitHub Actions workflows to automate development, t
 
 **What it does:**
 
-- ✅ Runs quality checks (tests, linting, typecheck)
+- ✅ Runs quality checks (linting, typecheck)
 - 🏗️ Builds the package
 - 📦 Publishes to npm with provenance
 - 🏷️ Creates GitHub release (for manual triggers)
@@ -134,9 +131,7 @@ All workflows include quality checks:
 
 - ✅ TypeScript compilation
 - ✅ Biome linting and formatting
-- ✅ Full test suite
 - ✅ Build verification
-- ✅ Coverage reporting
 
 ## 🏷️ Versioning Strategy
 
@@ -161,8 +156,7 @@ When contributing:
 
 1. All PRs trigger CI workflow
 2. Must pass all quality checks
-3. Coverage reports help identify untested code
-4. Dependencies are automatically kept up-to-date
+3. Dependencies are automatically kept up-to-date
 
 ## 🔗 Useful Links
 
