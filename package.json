@@ -79,7 +79,7 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "@types/turndown": "^5.0.6",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2008",
     "typescript": "rc",
